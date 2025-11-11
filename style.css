@@ -1,0 +1,15 @@
+h1{
+    color: red ; background-color: pink;text-align: center;
+}
+
+li{ 
+    color: green;
+}
+a{
+color: green;
+}
+.text{ 
+color: rgb(214, 173, 120); background-color:rgb(201, 198, 198);
+}
+p{color: gray;text-decoration: underline;
+}
